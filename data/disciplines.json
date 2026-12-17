@@ -1,0 +1,23 @@
+[
+  {
+    "id": "d001",
+    "name": "Математический анализ",
+    "teacher_id": "teacher_01",
+    "group_ids": ["g301"],
+    "lesson_type": "lecture"
+  },
+  {
+    "id": "d002",
+    "name": "Программирование",
+    "teacher_id": "teacher_02",
+    "group_ids": ["g301", "g302"],
+    "lesson_type": "lecture"
+  },
+  {
+    "id": "d003",
+    "name": "Базы данных",
+    "teacher_id": "teacher_02",
+    "group_ids": ["g302"],
+    "lesson_type": "lab"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "g301",
+    "name": "ИВТ-301",
+    "course": 1,
+    "program": "ИВТ",
+    "curator_id": "curator_01",
+    "deputy_dean_scope": "faculty_it"
+  },
+  {
+    "id": "g302",
+    "name": "ИВТ-302",
+    "course": 2,
+    "program": "ИВТ",
+    "curator_id": "curator_02",
+    "deputy_dean_scope": "faculty_it"
+  }
+]

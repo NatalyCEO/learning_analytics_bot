@@ -1,0 +1,14 @@
+openai
+python-dotenv
+pydantic
+requests
+openpyxl
+python-docx
+pypdf
+fpdf2
+python-pptx
+matplotlib
+numpy
+PyYAML
+pillow
+imageio-ffmpeg

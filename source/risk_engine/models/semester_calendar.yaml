@@ -1,0 +1,31 @@
+# Academic semester windows used for cumulative attendance and week grids.
+# Adjust dates when a new semester starts.
+semesters:
+  - id: 2023-2024-autumn
+    label: "Осень 2023/2024"
+    start: "2023-09-01"
+    end: "2024-01-31"
+  - id: 2023-2024-spring
+    label: "Весна 2023/2024"
+    start: "2024-02-01"
+    end: "2024-06-30"
+  - id: 2024-2025-autumn
+    label: "Осень 2024/2025"
+    start: "2024-09-01"
+    end: "2025-01-31"
+  - id: 2024-2025-spring
+    label: "Весна 2024/2025"
+    start: "2025-02-01"
+    end: "2025-06-30"
+  - id: 2025-2026-autumn
+    label: "Осень 2025/2026"
+    start: "2025-09-01"
+    end: "2026-01-31"
+  - id: 2025-2026-spring
+    label: "Весна 2025/2026"
+    start: "2026-02-01"
+    end: "2026-06-30"
+  - id: 2026-2027-autumn
+    label: "Осень 2026/2027"
+    start: "2026-09-01"
+    end: "2027-01-31"

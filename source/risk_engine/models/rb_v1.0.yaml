@@ -1,0 +1,45 @@
+model_version: rb_v1.0_2026S1
+aggregator: rule_based
+factors:
+  - name: att
+    weight: 0.30
+    cap: 0.40
+  - name: grade
+    weight: 0.25
+    cap: 0.35
+  - name: debt
+    weight: 0.25
+    cap: 0.35
+  - name: lms
+    weight: 0.20
+    cap: 0.30
+params:
+  lambda: 0.25
+  alpha: 0.35
+  beta: 0.50
+  z_crit: -1.0
+  z_span: 2.0
+  theta: 0.0
+  delta: 0.05
+  n_min_cohort: 30
+  confirmation_weeks: 2
+  confirmation_min_factors: 2
+  confirmation_factor_pp: 15.0
+  # Phase A expert defaults when cohort norms are not calibrated yet
+  expert_tau_att: 0.75
+  expert_tau_lms: 0.50
+  expert_grade_mu: 4.0
+  expert_grade_sigma: 0.8
+  ewma_alpha: 0.35
+  online_score_max: 10.0
+category_thresholds:
+  low_max: 30
+  mid_max: 60
+expert_tau_clip:
+  att:
+    min: 0.40
+    max: 0.95
+  lms:
+    min: 0.10
+    max: 1.00
+education_form_filter: очн

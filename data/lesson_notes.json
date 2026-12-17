@@ -1,0 +1,26 @@
+[
+  {
+    "id": "note_001",
+    "schedule_slot_id": "slot_g301_mon_1",
+    "date": "2026-07-20",
+    "author_id": "teacher_01",
+    "text": "Подготовить мини-тест по пределам для ИВТ-301",
+    "updated_at": "2026-07-19T18:00:00"
+  },
+  {
+    "id": "note_002",
+    "schedule_slot_id": "slot_g301_wed_1",
+    "date": "2026-07-22",
+    "author_id": "teacher_01",
+    "text": "повторить циклы и списки перед контрольной",
+    "updated_at": "2026-07-22T13:41:36"
+  },
+  {
+    "id": "note_003",
+    "schedule_slot_id": "slot_g302_wed_1",
+    "date": "2026-07-22",
+    "author_id": "teacher_02",
+    "text": "Лаба: нормализация БД, выдать вариант 2",
+    "updated_at": "2026-07-22T09:00:00"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "gr001",
+    "student_id": "s001",
+    "discipline_id": "d002",
+    "date": "2025-03-10",
+    "grade": 4.0,
+    "grade_display": "4",
+    "work_name": "Лаб 1",
+    "grade_type": "lab",
+    "comment": null
+  },
+  {
+    "id": "gr002",
+    "student_id": "s001",
+    "discipline_id": "d002",
+    "date": "2025-03-15",
+    "grade": 5.0,
+    "grade_display": "5",
+    "work_name": "Лаб 2",
+    "grade_type": "lab",
+    "comment": null
+  },
+  {
+    "id": "gr003",
+    "student_id": "s002",
+    "discipline_id": "d002",
+    "date": "2025-03-10",
+    "grade": 3.0,
+    "grade_display": "3",
+    "work_name": "Лаб 1",
+    "grade_type": "lab",
+    "comment": null
+  },
+  {
+    "id": "gr004",
+    "student_id": "s002",
+    "discipline_id": "d002",
+    "date": "2025-03-15",
+    "grade": 2.5,
+    "grade_display": "2.5",
+    "work_name": "Лаб 2",
+    "grade_type": "lab",
+    "comment": null
+  },
+  {
+    "id": "gr005",
+    "student_id": "s004",
+    "discipline_id": "d002",
+    "date": "2025-03-10",
+    "grade": 2.0,
+    "grade_display": "2",
+    "work_name": "Лаб 1",
+    "grade_type": "lab",
+    "comment": null
+  },
+  {
+    "id": "gr006",
+    "student_id": "s004",
+    "discipline_id": "d002",
+    "date": "2025-03-15",
+    "grade": 2.5,
+    "grade_display": "2.5",
+    "work_name": "Лаб 2",
+    "grade_type": "lab",
+    "comment": null
+  },
+  {
+    "id": "gr007",
+    "student_id": "s003",
+    "discipline_id": "d002",
+    "date": "2025-03-15",
+    "grade": 5.0,
+    "grade_display": "5",
+    "work_name": "Лаб 2",
+    "grade_type": "lab",
+    "comment": null
+  },
+  {
+    "id": "gr008",
+    "student_id": "s008",
+    "discipline_id": "d003",
+    "date": "2025-03-12",
+    "grade": 2.5,
+    "grade_display": "2.5",
+    "work_name": "Практика 1",
+    "grade_type": "practice",
+    "comment": null
+  },
+  {
+    "id": "gr98b892",
+    "student_id": "s001",
+    "discipline_id": "d001",
+    "date": "2026-07-21",
+    "grade": 3.0,
+    "grade_display": "3.0",
+    "work_name": null,
+    "grade_type": "current",
+    "comment": null
+  },
+  {
+    "id": "gr0728fb",
+    "student_id": "s005",
+    "discipline_id": "d001",
+    "date": "2026-07-21",
+    "grade": 5.0,
+    "grade_display": "5.0",
+    "work_name": null,
+    "grade_type": "current",
+    "comment": null
+  },
+  {
+    "id": "gr02d620",
+    "student_id": "s006",
+    "discipline_id": "d003",
+    "date": "2026-07-21",
+    "grade": 3.0,
+    "grade_display": "3.0",
+    "work_name": null,
+    "grade_type": "current",
+    "comment": null
+  },
+  {
+    "id": "grfb0e15",
+    "student_id": "s008",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "grade": 4.0,
+    "grade_display": "4.0",
+    "work_name": null,
+    "grade_type": "current",
+    "comment": null
+  },
+  {
+    "id": "gr6ad130",
+    "student_id": "s003",
+    "discipline_id": "d002",
+    "date": "2026-07-22",
+    "grade": 100.0,
+    "grade_display": "100.0",
+    "grade_scale": "hundred_point",
+    "work_name": null,
+    "grade_type": "current",
+    "comment": null
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "s001",
+    "full_name": "Иванов Иван Иванович",
+    "group_id": "g301",
+    "course": 1,
+    "program": "ИВТ",
+    "prev_semester_grade": 4.2,
+    "debts_prev": 0,
+    "debts_prev2": 0,
+    "lms_activity": 0.78,
+    "support_status": "none"
+  },
+  {
+    "id": "s002",
+    "full_name": "Петров Пётр Петрович",
+    "group_id": "g301",
+    "course": 1,
+    "program": "ИВТ",
+    "prev_semester_grade": 3.1,
+    "debts_prev": 1,
+    "debts_prev2": 0,
+    "lms_activity": 0.45,
+    "support_status": "active"
+  },
+  {
+    "id": "s003",
+    "full_name": "Сидорова Анна Сергеевна",
+    "group_id": "g301",
+    "course": 1,
+    "program": "ИВТ",
+    "prev_semester_grade": 4.5,
+    "debts_prev": 0,
+    "debts_prev2": 0,
+    "lms_activity": 0.82,
+    "support_status": "observation"
+  },
+  {
+    "id": "s004",
+    "full_name": "Козлов Дмитрий Алексеевич",
+    "group_id": "g301",
+    "course": 1,
+    "program": "ИВТ",
+    "prev_semester_grade": 2.8,
+    "debts_prev": 2,
+    "debts_prev2": 1,
+    "lms_activity": 0.35,
+    "support_status": "active"
+  },
+  {
+    "id": "s005",
+    "full_name": "Морозова Елена Викторовна",
+    "group_id": "g301",
+    "course": 1,
+    "program": "ИВТ",
+    "prev_semester_grade": 3.9,
+    "debts_prev": 0,
+    "debts_prev2": 0,
+    "lms_activity": 0.71,
+    "support_status": "none"
+  },
+  {
+    "id": "s006",
+    "full_name": "Волков Андрей Николаевич",
+    "group_id": "g302",
+    "course": 2,
+    "program": "ИВТ",
+    "prev_semester_grade": 3.5,
+    "debts_prev": 0,
+    "debts_prev2": 0,
+    "lms_activity": 0.62,
+    "support_status": "none"
+  },
+  {
+    "id": "s007",
+    "full_name": "Новикова Мария Олеговна",
+    "group_id": "g302",
+    "course": 2,
+    "program": "ИВТ",
+    "prev_semester_grade": 4.0,
+    "debts_prev": 0,
+    "debts_prev2": 0,
+    "lms_activity": 0.68,
+    "support_status": "none"
+  },
+  {
+    "id": "s008",
+    "full_name": "Смирнов Олег Игоревич",
+    "group_id": "g302",
+    "course": 2,
+    "program": "ИВТ",
+    "prev_semester_grade": 2.5,
+    "debts_prev": 2,
+    "debts_prev2": 0,
+    "lms_activity": 0.28,
+    "support_status": "active"
+  },
+  {
+    "id": "s009",
+    "full_name": "Иванов Сергей Павлович",
+    "group_id": "g302",
+    "course": 2,
+    "program": "ИВТ",
+    "prev_semester_grade": 3.7,
+    "debts_prev": 0,
+    "debts_prev2": 0,
+    "lms_activity": 0.55,
+    "support_status": "none"
+  }
+]

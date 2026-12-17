@@ -1,0 +1,123 @@
+[
+  {
+    "id": "slot_g301_mon_1",
+    "group_id": "g301",
+    "discipline_id": "d001",
+    "teacher_id": "teacher_01",
+    "weekday": 0,
+    "start_time": "09:00",
+    "end_time": "10:30",
+    "lesson_type": "lecture",
+    "room": "А-101"
+  },
+  {
+    "id": "slot_g301_mon_2",
+    "group_id": "g301",
+    "discipline_id": "d002",
+    "teacher_id": "teacher_01",
+    "weekday": 0,
+    "start_time": "10:45",
+    "end_time": "12:20",
+    "lesson_type": "practice",
+    "room": "В-205"
+  },
+  {
+    "id": "slot_g301_tue_1",
+    "group_id": "g301",
+    "discipline_id": "d002",
+    "teacher_id": "teacher_02",
+    "weekday": 1,
+    "start_time": "09:00",
+    "end_time": "10:30",
+    "lesson_type": "lecture",
+    "room": "А-110"
+  },
+  {
+    "id": "slot_g301_wed_1",
+    "group_id": "g301",
+    "discipline_id": "d002",
+    "teacher_id": "teacher_01",
+    "weekday": 2,
+    "start_time": "09:00",
+    "end_time": "10:30",
+    "lesson_type": "practice",
+    "room": "В-205"
+  },
+  {
+    "id": "slot_g301_thu_1",
+    "group_id": "g301",
+    "discipline_id": "d001",
+    "teacher_id": "teacher_01",
+    "weekday": 3,
+    "start_time": "10:45",
+    "end_time": "12:20",
+    "lesson_type": "lecture",
+    "room": "А-101"
+  },
+  {
+    "id": "slot_g301_fri_1",
+    "group_id": "g301",
+    "discipline_id": "d002",
+    "teacher_id": "teacher_02",
+    "weekday": 4,
+    "start_time": "09:00",
+    "end_time": "10:30",
+    "lesson_type": "lecture",
+    "room": "А-110"
+  },
+  {
+    "id": "slot_g302_mon_1",
+    "group_id": "g302",
+    "discipline_id": "d003",
+    "teacher_id": "teacher_02",
+    "weekday": 0,
+    "start_time": "14:00",
+    "end_time": "15:30",
+    "lesson_type": "lab",
+    "room": "С-310"
+  },
+  {
+    "id": "slot_g302_tue_1",
+    "group_id": "g302",
+    "discipline_id": "d002",
+    "teacher_id": "teacher_01",
+    "weekday": 1,
+    "start_time": "10:45",
+    "end_time": "12:20",
+    "lesson_type": "practice",
+    "room": "В-207"
+  },
+  {
+    "id": "slot_g302_wed_1",
+    "group_id": "g302",
+    "discipline_id": "d003",
+    "teacher_id": "teacher_02",
+    "weekday": 2,
+    "start_time": "14:00",
+    "end_time": "15:30",
+    "lesson_type": "lab",
+    "room": "С-310"
+  },
+  {
+    "id": "slot_g302_thu_1",
+    "group_id": "g302",
+    "discipline_id": "d002",
+    "teacher_id": "teacher_02",
+    "weekday": 3,
+    "start_time": "10:45",
+    "end_time": "12:20",
+    "lesson_type": "lecture",
+    "room": "А-110"
+  },
+  {
+    "id": "slot_g302_fri_1",
+    "group_id": "g302",
+    "discipline_id": "d002",
+    "teacher_id": "teacher_01",
+    "weekday": 4,
+    "start_time": "09:00",
+    "end_time": "10:30",
+    "lesson_type": "practice",
+    "room": "В-207"
+  }
+]

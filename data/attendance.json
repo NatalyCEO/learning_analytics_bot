@@ -1,0 +1,240 @@
+[
+  {
+    "student_id": "s001",
+    "discipline_id": "d001",
+    "date": "2026-03-10",
+    "present": true,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s002",
+    "discipline_id": "d001",
+    "date": "2026-03-10",
+    "present": false,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s003",
+    "discipline_id": "d001",
+    "date": "2026-03-10",
+    "present": true,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s004",
+    "discipline_id": "d001",
+    "date": "2026-03-10",
+    "present": false,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s005",
+    "discipline_id": "d001",
+    "date": "2026-03-10",
+    "present": true,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s001",
+    "discipline_id": "d002",
+    "date": "2026-03-12",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s002",
+    "discipline_id": "d002",
+    "date": "2026-03-12",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s003",
+    "discipline_id": "d002",
+    "date": "2026-03-12",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s004",
+    "discipline_id": "d002",
+    "date": "2026-03-12",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s005",
+    "discipline_id": "d002",
+    "date": "2026-03-12",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s006",
+    "discipline_id": "d002",
+    "date": "2026-03-12",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s007",
+    "discipline_id": "d002",
+    "date": "2026-03-12",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s008",
+    "discipline_id": "d002",
+    "date": "2026-03-12",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s002",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s004",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s001",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s002",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s003",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s004",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s005",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s001",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s002",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s003",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": false,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s004",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s005",
+    "discipline_id": "d002",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "practice"
+  },
+  {
+    "student_id": "s001",
+    "discipline_id": "d001",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s002",
+    "discipline_id": "d001",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s003",
+    "discipline_id": "d001",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s004",
+    "discipline_id": "d001",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s005",
+    "discipline_id": "d001",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "lecture"
+  },
+  {
+    "student_id": "s006",
+    "discipline_id": "d003",
+    "date": "2026-07-21",
+    "present": false,
+    "lesson_type": "lab"
+  },
+  {
+    "student_id": "s007",
+    "discipline_id": "d003",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "lab"
+  },
+  {
+    "student_id": "s008",
+    "discipline_id": "d003",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "lab"
+  },
+  {
+    "student_id": "s009",
+    "discipline_id": "d003",
+    "date": "2026-07-21",
+    "present": true,
+    "lesson_type": "lab"
+  }
+]

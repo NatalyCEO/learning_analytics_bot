@@ -1,0 +1,112 @@
+[
+  {
+    "id": "h001",
+    "student_id": "s002",
+    "date": "2026-03-05",
+    "responsible": "Куратор Иванова",
+    "author_role": "curator",
+    "action": "Начато сопровождение: беседа со студентом",
+    "next_step": "Созвон с родителями",
+    "next_responsible": "Куратор Иванова",
+    "comment": "Снижение посещаемости и долг по матанализу"
+  },
+  {
+    "id": "h002",
+    "student_id": "s004",
+    "date": "2026-03-08",
+    "responsible": "Зам. декана Смирнов",
+    "author_role": "deputy_dean",
+    "action": "Эскалация кейса на уровень деканата",
+    "next_step": "Составить индивидуальный план закрытия долгов",
+    "next_responsible": "Куратор Иванова",
+    "comment": "Две задолженности, низкая LMS-активность"
+  },
+  {
+    "id": "h003",
+    "student_id": "s003",
+    "date": "2026-03-11",
+    "responsible": "Куратор Иванова",
+    "author_role": "curator",
+    "action": "Перевод в наблюдение после улучшения показателей",
+    "next_step": "Контроль посещаемости 2 недели",
+    "next_responsible": "Куратор Иванова",
+    "comment": "Закрыла долги, динамика положительная"
+  },
+  {
+    "id": "hea97fc",
+    "student_id": "s002",
+    "date": "2026-03-17",
+    "responsible": "Куратор Иванова",
+    "author_role": "curator",
+    "action": "Беседа со студентом и родителями",
+    "next_step": "Контроль посещаемости на неделе",
+    "next_responsible": "Куратор Иванова",
+    "comment": "Обещал ходить на пары"
+  },
+  {
+    "id": "h425733",
+    "student_id": "s002",
+    "date": "2026-07-21",
+    "responsible": "куратор Иванова",
+    "author_role": "curator",
+    "action": "Проведена беседа о пропусках",
+    "next_step": "Контроль посещаемости на неделе",
+    "next_responsible": "куратор Иванова",
+    "comment": null
+  },
+  {
+    "id": "h7051a8",
+    "student_id": "s002",
+    "date": "2026-03-17",
+    "responsible": "Куратор Иванова",
+    "author_role": "curator",
+    "action": "Беседа со студентом",
+    "next_step": "Созвон с родителями",
+    "next_responsible": "Куратор Иванова",
+    "comment": "Снижение посещаемости"
+  },
+  {
+    "id": "h8ab828",
+    "student_id": "s004",
+    "date": "2026-03-17",
+    "responsible": "Зам. декана Смирнов",
+    "author_role": "curator",
+    "action": "Эскалация кейса",
+    "next_step": "План закрытия долгов",
+    "next_responsible": "Куратор Иванова",
+    "comment": "2 задолженности"
+  },
+  {
+    "id": "h30b4f5",
+    "student_id": "s003",
+    "date": "2026-03-17",
+    "responsible": "Куратор Иванова",
+    "author_role": "curator",
+    "action": "Контроль динамики",
+    "next_step": "Снять с активного сопровождения через неделю",
+    "next_responsible": "Куратор Иванова",
+    "comment": "Положительная динамика"
+  },
+  {
+    "id": "h11cc3a",
+    "student_id": "s002",
+    "date": "2026-07-21",
+    "responsible": "куратор иванова",
+    "author_role": "deputy_dean",
+    "action": "была проведена беседа со студентом",
+    "next_step": "разговор с родителями",
+    "next_responsible": "куратор иванова",
+    "comment": "стабильное снижение посещаемости на протяжении 2 месяцев"
+  },
+  {
+    "id": "hd31fca",
+    "student_id": "s004",
+    "date": "2026-07-21",
+    "responsible": "заместитель декана смирнов",
+    "author_role": "deputy_dean",
+    "action": "эскалация кейса",
+    "next_step": "разработка плана закрытия долгов",
+    "next_responsible": "куратор иванова",
+    "comment": "у студента 2 задолженности"
+  }
+]

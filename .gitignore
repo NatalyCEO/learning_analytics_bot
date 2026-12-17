@@ -1,0 +1,32 @@
+# Secrets & local env
+.env
+.env.local
+setenv.bat
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Tools / IDE / OS
+.idea/
+.vscode/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
+
+# Runtime & generated locally
+autotest/vector_store_id.txt
+vector_store_id.txt
+data/telegram_uploads/*
+!data/telegram_uploads/.gitignore
+
+

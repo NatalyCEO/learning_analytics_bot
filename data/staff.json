@@ -1,0 +1,33 @@
+[
+  {
+    "id": "teacher_01",
+    "full_name": "Преподаватель Смирнова",
+    "role": "teacher",
+    "discipline_ids": ["d001", "d002"]
+  },
+  {
+    "id": "teacher_02",
+    "full_name": "Преподаватель Козлов",
+    "role": "teacher",
+    "discipline_ids": ["d002", "d003"]
+  },
+  {
+    "id": "curator_01",
+    "full_name": "Куратор Иванова",
+    "role": "curator",
+    "group_ids": ["g301"]
+  },
+  {
+    "id": "curator_02",
+    "full_name": "Куратор Петрова",
+    "role": "curator",
+    "group_ids": ["g302"]
+  },
+  {
+    "id": "deputy_01",
+    "full_name": "Зам. декана Орлова",
+    "role": "deputy_dean",
+    "faculty_scope": "faculty_it",
+    "group_ids": ["g301", "g302"]
+  }
+]
